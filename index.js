@@ -194,7 +194,7 @@ function NewPartyForm() {
       name: raw.name,
       description: raw.description,
       location: raw.location,
-      date: new Date(raw.date).toISOString(), // <- required by API
+      date: new Date(raw.date).toISOString(), 
     };
 
     await addParty(party);
